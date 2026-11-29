@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T03:15:11.834Z",
+  "builtAt": "2026-11-29T12:11:46.325Z",
   "items": [
     {
       "id": "416424",
@@ -409,7 +409,7 @@
       "due": "2026-12-04",
       "allDay": true,
       "url": "https://rollins.instructure.com/courses/25029/assignments/412459",
-      "desc": ""
+      "desc": "Due Fri, Dec 4 (last day of class)\nRequirements\n------------\n* Your complete, working system (all milestones integrated)\n* A short written summary (roughly half a page): what the system does, what you're most proud of, and what you'd improve with more time\n* A recorded demo video (5–10 min), no live presentation required. Screen-record yourself running the system, showing the multi-client and distributed/P2P features working. Submitted via Canvas.\nRubric (20 pts)\n---------------\nCriterion…"
     },
     {
       "id": "415523",
@@ -419,7 +419,7 @@
       "due": "2026-12-11",
       "allDay": false,
       "url": "https://rollins.instructure.com/courses/25418/assignments/415523",
-      "desc": ""
+      "desc": "The Final is at 8:00 AM December 11th in our regular classroom."
     },
     {
       "id": "395726",
