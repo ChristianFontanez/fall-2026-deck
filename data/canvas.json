@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-11-30T02:31:44.845Z",
+  "builtAt": "2026-11-30T12:17:49.623Z",
   "items": [
-    {
-      "id": "416424",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Design an AS-Level Topology",
-      "due": "2026-10-30",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/416424",
-      "desc": "Worksheet in class"
-    },
-    {
-      "id": "416771",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Pop Quiz: Link-State, Distance-Vector & ASes",
-      "due": "2026-10-30",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/416771",
-      "desc": ""
-    },
     {
       "id": "415526",
       "courseKey": "cms270",
