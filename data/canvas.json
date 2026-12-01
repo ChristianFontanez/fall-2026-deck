@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T02:41:56.464Z",
+  "builtAt": "2026-12-01T20:39:14.783Z",
   "items": [
     {
       "id": "415526",
@@ -370,6 +370,16 @@
       "allDay": true,
       "url": "https://rollins.instructure.com/courses/25193/assignments/412699",
       "desc": "Our project presentations will take place on December 2 and December 4. Each group will have 10 minutes to present, followed by 5 minutes for questions and discussion. The presentation order will be announced separately.\nPresent your research question, data, statistical methods, key results, and conclusions, including important limitations. Your main analysis and conclusions should be ready by the presentation. Please read the attached [Project Presentation Guidelines]…"
+    },
+    {
+      "id": "419754",
+      "courseKey": "cms450",
+      "code": "CMS 450",
+      "title": "Activity: Trace a TLS Handshake",
+      "due": "2026-12-02",
+      "allDay": true,
+      "url": "https://rollins.instructure.com/courses/25029/assignments/419754",
+      "desc": ""
     },
     {
       "id": "416095",
