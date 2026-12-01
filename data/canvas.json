@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T12:17:49.623Z",
+  "builtAt": "2026-12-01T02:41:56.464Z",
   "items": [
     {
       "id": "415526",
@@ -350,6 +350,16 @@
       "allDay": true,
       "url": "https://rollins.instructure.com/courses/25029/assignments/412458",
       "desc": "Due Sun, Nov 29 (end of Thanksgiving Break)\nRequirements\n------------\nChoose one of the following:\n* Peer discovery: clients can discover each other (not just the server) and exchange a message directly, without routing through the server\n* Direct file transfer: one client sends a file directly to another client, peer-to-peer, framed as a minimal FTP-like transfer\n* Your own distributed feature, if you're on a custom track and neither option above fits naturally (e.g., peer-to-peer game state…"
+    },
+    {
+      "id": "419467",
+      "courseKey": "cms450",
+      "code": "CMS 450",
+      "title": "Activity: CSMA/CA with RTS/CTS",
+      "due": "2026-11-30",
+      "allDay": true,
+      "url": "https://rollins.instructure.com/courses/25029/assignments/419467",
+      "desc": "[W15_CSMA_CA_RTS_CTS_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3647032?wrap=1)"
     },
     {
       "id": "412699",
