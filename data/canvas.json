@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-02T16:26:01.528Z",
+  "builtAt": "2026-12-03T18:27:34.310Z",
   "items": [
-    {
-      "id": "416480",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: OSPF Area Design",
-      "due": "2026-11-02",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/416480",
-      "desc": "Worksheet in class"
-    },
     {
       "id": "416583",
       "courseKey": "mat219",
