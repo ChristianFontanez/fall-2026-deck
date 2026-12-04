@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-12-04T09:48:53.835Z",
+  "builtAt": "2026-12-04T18:49:35.795Z",
   "items": [
-    {
-      "id": "416583",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Readiness Assessment - Two sample statistical inference (Day 2)",
-      "due": "2026-11-04",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/416583",
-      "desc": ""
-    },
-    {
-      "id": "416220",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Homework 9: Hypothesis testing for one mean, errors, power",
-      "due": "2026-11-04",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/416220",
-      "desc": "[Here] (https://rollins.instructure.com/courses/25193/files/3589298?wrap=1) is the homework problems.\nInstruction\n-----------\n* Grab a piece of blank paper. If you prefer to do it on tablet, it's fine too.\n* Include your name and the following Honor Code in your homework:\nOn my honor, I have not given, nor received, nor witnessed any unauthorized assistance on this work.\n* Show your work. If you write answer only, there is no way for me to figure out whether it's your work, or friends' work, or…"
-    },
     {
       "id": "416088",
       "courseKey": "cms270",
