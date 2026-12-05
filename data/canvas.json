@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-12-05T01:37:36.381Z",
+  "builtAt": "2026-12-05T09:46:34.276Z",
   "items": [
-    {
-      "id": "416088",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Lab 5: Project Pitch",
-      "due": "2026-11-04",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416088",
-      "desc": "This is the standalone version of today's lab, written so it stands on its own if you weren't in class for the project kickoff. If you were in class, the requirements are the same as what was announced, this just spells each part out in more detail.\nThis one is short and low-pressure on purpose. It's the first draft of your thinking, and it feeds straight into Milestone 1, due Sun, Nov 8. Nothing here locks you in. If your idea changes between now and Sunday, that's fine.…"
-    },
-    {
-      "id": "416481",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Assignment: BGP Path-Selection Worksheet",
-      "due": "2026-11-04",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/416481",
-      "desc": "Worksheet in class"
-    },
     {
       "id": "416534",
       "courseKey": "mat219",
