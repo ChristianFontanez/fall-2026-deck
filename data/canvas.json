@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-12-06T08:38:21.440Z",
+  "builtAt": "2026-12-06T17:27:47.899Z",
   "items": [
-    {
-      "id": "416534",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Quiz 4 - Hypothesis testing (one sample)",
-      "due": "2026-11-06",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/416534",
-      "desc": ""
-    },
-    {
-      "id": "416790",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Readiness Assessment - Mean difference for Paired Data",
-      "due": "2026-11-06",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/416790",
-      "desc": ""
-    },
     {
       "id": "416482",
       "courseKey": "cms450",
