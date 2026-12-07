@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-07T04:38:10.494Z",
+  "builtAt": "2026-12-07T16:20:18.755Z",
   "items": [
-    {
-      "id": "416482",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Guided Mininet Exercise",
-      "due": "2026-11-06",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/416482",
-      "desc": "[W11_Guided_Mininet_Exercise_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3612989?wrap=1)"
-    },
     {
       "id": "416091",
       "courseKey": "cms270",
