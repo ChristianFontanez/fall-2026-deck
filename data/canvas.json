@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-12-09T02:45:09.842Z",
+  "builtAt": "2026-12-09T16:08:27.446Z",
   "items": [
-    {
-      "id": "416091",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Milestone 1: Topic & Class Design",
-      "due": "2026-11-08",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416091",
-      "desc": "Due: Sunday, Nov 8, 11:59 PM · 50 points\nCovers: class design, composition, inheritance/interfaces, UML, JUnit, and event-driven programming (Weeks 1-11). This is the first of four project submissions: M1 (design), M2 (GUI), M3 (design pattern), and the Final submission + demo.\n-----------------------------\nThe Project, in One Paragraph\n-----------------------------\nFor the rest of the semester you're building one program of your own choosing: a game, a small tool, a tracker, whatever you're…"
-    },
-    {
-      "id": "416906",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Readiness Assessment - Power for Two Means",
-      "due": "2026-11-09",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/416906",
-      "desc": ""
-    },
     {
       "id": "416677",
       "courseKey": "mat219",
