@@ -1,36 +1,6 @@
 {
-  "builtAt": "2026-12-11T12:08:09.683Z",
+  "builtAt": "2026-12-12T05:57:43.549Z",
   "items": [
-    {
-      "id": "416089",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Lab 6: M2 Working Time",
-      "due": "2026-11-11",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416089",
-      "desc": "Either commit your code on github and provide a link to your repo and add chaotictoejam as a collaborator or upload a zip of the work you did in class."
-    },
-    {
-      "id": "417681",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Pop Quiz 11/11",
-      "due": "2026-11-11",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/417681",
-      "desc": ""
-    },
-    {
-      "id": "412456",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Term Project: Milestone 3",
-      "due": "2026-11-11",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/412456",
-      "desc": "Due Wed, Nov 11 (before Exam 2)\nRequirements\n------------\n* Server must handle multiple clients at the same time, not just sequentially\n* Client and server must run on separate machines (two lab machines, your laptop + a classmate's, or your laptop + a cloud VM, any real network path counts, not just localhost)\n* Demonstrate at least 2 clients connected and interacting with the server simultaneously\nWhere AI can help\n-----------------\nUnderstanding concurrency approaches (threading vs.…"
-    },
     {
       "id": "417244",
       "courseKey": "mat219",
