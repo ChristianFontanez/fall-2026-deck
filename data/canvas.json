@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-13T09:32:50.970Z",
+  "builtAt": "2026-12-14T01:19:56.532Z",
   "items": [
-    {
-      "id": "417244",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Midterm 2",
-      "due": "2026-11-13",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/417244",
-      "desc": ""
-    },
     {
       "id": "395725",
       "courseKey": "cms450",
