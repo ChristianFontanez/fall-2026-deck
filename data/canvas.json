@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-14T01:19:56.532Z",
+  "builtAt": "2026-12-14T15:55:48.442Z",
   "items": [
-    {
-      "id": "395725",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Exam 2",
-      "due": "2026-11-13",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/395725",
-      "desc": ""
-    },
     {
       "id": "416092",
       "courseKey": "cms270",
