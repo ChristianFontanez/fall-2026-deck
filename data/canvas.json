@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-15T12:31:55.517Z",
+  "builtAt": "2026-12-16T06:06:17.976Z",
   "items": [
-    {
-      "id": "416092",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Milestone 2: GUI Integration",
-      "due": "2026-11-15",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416092",
-      "desc": "Due: Sunday, Nov 15, 11:59 PM · 50 points\nCovers: GUI basics, components and listeners, and separating GUI from logic (Week 12). Builds directly on your Milestone 1 design and code.\n-------------------\nWhat Milestone 2 Is\n-------------------\nPut a graphical user interface on top of the design you already have, without tangling the two together. The GUI is the last, thinnest layer. Your logic classes from M1 should barely need to change to support it, and your tests should keep passing without…"
-    },
     {
       "id": "417835",
       "courseKey": "mat219",
