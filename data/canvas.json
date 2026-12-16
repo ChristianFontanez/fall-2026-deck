@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-16T06:06:17.976Z",
+  "builtAt": "2026-12-16T17:24:19.251Z",
   "items": [
-    {
-      "id": "417835",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Readiness Assessment - ANOVA",
-      "due": "2026-11-16",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/417835",
-      "desc": ""
-    },
     {
       "id": "417839",
       "courseKey": "cms450",
