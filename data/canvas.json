@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-17T03:31:23.447Z",
+  "builtAt": "2026-12-17T10:31:15.198Z",
   "items": [
-    {
-      "id": "417839",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Compute CRC by Hand",
-      "due": "2026-11-16",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/417839",
-      "desc": "Perform a CRC calculation by hand using binary division, so the concept from the video becomes a mechanical skill, not just an idea.\n[W13_Compute_CRC_by_Hand_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3628980?wrap=1)"
-    },
     {
       "id": "417955",
       "courseKey": "mat219",
