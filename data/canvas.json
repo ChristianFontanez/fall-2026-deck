@@ -1,36 +1,6 @@
 {
-  "builtAt": "2026-12-19T01:04:08.720Z",
+  "builtAt": "2026-12-19T06:28:40.074Z",
   "items": [
-    {
-      "id": "416090",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Lab 7: Pattern Application Sketch",
-      "due": "2026-11-18",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416090",
-      "desc": "This is the standalone version of today's lab, written so it stands on its own if you weren't in class for the Observer walkthrough. If you were in class, the requirements are the same as what was announced, this just spells each part out in more detail.\nThis lab is the planning step for Milestone 3, due Sun, Nov 22, where you apply at least one pattern to your project. It's also practice for presentations: when you present, you'll need to explain why your pattern fits, in your own words.…"
-    },
-    {
-      "id": "417934",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Collision Simulation",
-      "due": "2026-11-18",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/417934",
-      "desc": "[W13_Collision_Simulation_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3628983?wrap=1)"
-    },
-    {
-      "id": "412698",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Project Draft",
-      "due": "2026-11-18",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/412698",
-      "desc": "Submit your group’s project draft following the attached [Project Draft Guidelines] (https://rollins.instructure.com/courses/25193/files/3582214?wrap=1). Build on your proposal, incorporate my feedback, and focus on your analysis, interpretation, limitations, and next steps.\nSubmit one set of files per group:\n*\nPDF draft: Approximately 800-1,200 words, excluding graphs, tables, code, and references. List all group members.\n*\nR Markdown file (.rmd): Include your code for data loading,…"
-    },
     {
       "id": "417243",
       "courseKey": "mat219",
