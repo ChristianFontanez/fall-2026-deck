@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-20T15:07:45.499Z",
+  "builtAt": "2026-12-20T19:24:35.268Z",
   "items": [
-    {
-      "id": "418507",
-      "courseKey": "mat219",
-      "code": "MAT 219",
-      "title": "Readiness Assessment - Multiple regression",
-      "due": "2026-11-20",
-      "allDay": false,
-      "url": "https://rollins.instructure.com/courses/25193/assignments/418507",
-      "desc": ""
-    },
     {
       "id": "417933",
       "courseKey": "cms450",
