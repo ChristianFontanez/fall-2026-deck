@@ -1,26 +1,6 @@
 {
-  "builtAt": "2026-12-21T01:54:39.335Z",
+  "builtAt": "2026-12-21T08:35:13.974Z",
   "items": [
-    {
-      "id": "417933",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Label Ethernet Frame",
-      "due": "2026-11-20",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/417933",
-      "desc": "[W13_Label_Ethernet_Frame_Capture_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3628987?wrap=1)"
-    },
-    {
-      "id": "418741",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Pop Quiz 11/20",
-      "due": "2026-11-20",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/418741",
-      "desc": ""
-    },
     {
       "id": "417840",
       "courseKey": "cms450",
