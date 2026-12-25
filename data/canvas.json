@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-25T01:08:57.682Z",
+  "builtAt": "2026-12-25T07:44:52.518Z",
   "items": [
-    {
-      "id": "416094",
-      "courseKey": "cms270",
-      "code": "CMS 270",
-      "title": "Milestone 3: Design Pattern Applied",
-      "due": "2026-11-24",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25418/assignments/416094",
-      "desc": "Due: Sunday, Nov 22, 11:59 PM Due: Tuesday, Nov 24, 11:59 PM · 50 points\nCovers: design patterns, Strategy and Observer (Week 13). Builds on your Milestone 2 project.\n-------------------\nWhat Milestone 3 Is\n-------------------\nFind a real problem in your own project that a design pattern solves, and apply the pattern there. The key word is real. A pattern earns its place by fixing something that was awkward without it: an if/else chain that grows every time you add an option, or a method that…"
-    },
     {
       "id": "417841",
       "courseKey": "cms450",
