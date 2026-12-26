@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-26T00:58:49.907Z",
+  "builtAt": "2026-12-26T07:09:02.680Z",
   "items": [
-    {
-      "id": "417841",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: Trace MAC Table Build Out",
-      "due": "2026-11-25",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/417841",
-      "desc": "Due: Wednesday, Nov 25, 11:59pm  |  Format: Individual  |  Est. time: ~35 min\nREAD FIRST: Work through the Week 14 page Switches vs. Routers & VLANs before you start this. Monday, Nov 23 has no class meeting, so this submission is your participation record for that day.\nNo AI on this, work it by hand: the Final will hand you a topology and a list of frames and ask you to build the tables yourself, with no resources. This is your practice for exactly that.\nLearning goal\n-------------\nTrace how…"
-    },
     {
       "id": "412458",
       "courseKey": "cms450",
