@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-29T23:47:32.299Z",
+  "builtAt": "2026-12-30T05:35:40.007Z",
   "items": [
-    {
-      "id": "412458",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Term Project: Milestone 4",
-      "due": "2026-11-29",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/412458",
-      "desc": "Due Sun, Nov 29 (end of Thanksgiving Break)\nRequirements\n------------\nChoose one of the following:\n* Peer discovery: clients can discover each other (not just the server) and exchange a message directly, without routing through the server\n* Direct file transfer: one client sends a file directly to another client, peer-to-peer, framed as a minimal FTP-like transfer\n* Your own distributed feature, if you're on a custom track and neither option above fits naturally (e.g., peer-to-peer game state…"
-    },
     {
       "id": "419467",
       "courseKey": "cms450",
