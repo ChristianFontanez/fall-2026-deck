@@ -1,16 +1,6 @@
 {
-  "builtAt": "2026-12-31T01:09:18.016Z",
+  "builtAt": "2026-12-31T08:01:21.971Z",
   "items": [
-    {
-      "id": "419467",
-      "courseKey": "cms450",
-      "code": "CMS 450",
-      "title": "Activity: CSMA/CA with RTS/CTS",
-      "due": "2026-11-30",
-      "allDay": true,
-      "url": "https://rollins.instructure.com/courses/25029/assignments/419467",
-      "desc": "[W15_CSMA_CA_RTS_CTS_Handout.pdf] (https://rollins.instructure.com/courses/25029/files/3647032?wrap=1)"
-    },
     {
       "id": "412699",
       "courseKey": "mat219",
